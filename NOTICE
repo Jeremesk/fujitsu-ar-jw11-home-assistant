@@ -1,0 +1,16 @@
+Fujitsu AR-JW11 for Home Assistant
+
+Adapted from Home Assistant Core 2026.12.3, Fujitsu Infrared, under Apache-2.0.
+https://github.com/home-assistant/core/tree/2026.12.3/homeassistant/components/fujitsu_infrared
+Changes include a separate integration domain, a transmit-only profile, ambient
+sensor discovery and on/off controls with last-mode restoration.
+
+The profile uses infrared-protocols (MIT, see LICENSE-infrared-protocols).
+https://github.com/home-assistant-libs/infrared-protocols
+Reference signal data came from SmartIR climate profile 1282.
+https://github.com/smartHomeHub/SmartIR/blob/master/codes/climate/1282.json
+
+Fujitsu artwork comes from Home Assistant Brands.
+https://github.com/home-assistant/brands/tree/master/core_brands/fujitsu
+Fujitsu trademarks belong to their respective owners. This independent project
+is unaffiliated with Fujitsu and the Home Assistant project.
